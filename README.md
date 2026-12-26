@@ -5,7 +5,11 @@ transaction log undo behaves weirdly so just dont make mistakes that you want to
 
 
 --------------------------------------------------
-licence:
+
+license:
+
 copy modify and use but dont make money off of it.
+
 end of license statement.
+
 --------------------------------------------------
